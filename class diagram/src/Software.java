@@ -1,2 +1,3 @@
-public class Software {
+public class Software extends DigitalAsset {
+    private String version;
 }
