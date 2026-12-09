@@ -1,4 +1,3 @@
-package PACKAGE_NAME;
-
-public class Ebook {
+public class Ebook extends DigitalAsset {
+    private String author;
 }
